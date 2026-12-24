@@ -18,7 +18,17 @@
       placeholder="Escribe aquí…"
     ></textarea>
 
-    <div class="progreso" aria-hidden="true"><div id="avance"></div></div>
+    <div
+      id="progreso"
+      class="progreso"
+      role="progressbar"
+      aria-label="Caracteres usados"
+      aria-valuemin="0"
+      aria-valuemax="120"
+      aria-valuenow="0"
+    >
+      <div id="avance"></div>
+    </div>
     <div class="barra">
       <span id="contador" class="contador">0 / 120 caracteres</span>
       <span id="restantes">120 restantes</span>
