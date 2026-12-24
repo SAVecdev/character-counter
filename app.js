@@ -2,7 +2,7 @@ const textarea = document.getElementById("mensaje");
 const contador = document.getElementById("contador");
 const restantes = document.getElementById("restantes");
 const advertencia = document.getElementById("advertencia");
-
+const reiniciar = document.getElementById("reiniciar");
 const avance = document.getElementById("avance");
 
 function actualizarInterfaz() {
@@ -19,4 +19,9 @@ function actualizarInterfaz() {
 }
 
 textarea.addEventListener("input", actualizarInterfaz);
+reiniciar.addEventListener("click", () => {
+  textarea.value = "";
+  actualizarInterfaz();
+  textarea.focus();
+});
 actualizarInterfaz();

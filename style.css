@@ -23,11 +23,36 @@ body {
   box-shadow: 0 16px 48px #0003;
 }
 
+.encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+#reiniciar {
+  font: inherit;
+  font-size: 0.875rem;
+  color: #7dd3fc;
+  background: transparent;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  padding: 0.55rem 0.75rem;
+  cursor: pointer;
+}
+
+#reiniciar:hover,
+#reiniciar:focus-visible {
+  background: #334155;
+  border-color: #7dd3fc;
+}
+
 label {
   display: block;
   font-size: 1.35rem;
   font-weight: 600;
-  margin-bottom: 1rem;
 }
 
 textarea {
