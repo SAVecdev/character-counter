@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contador de caracteres</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="tarjeta">
+    <label for="mensaje">Tu mensaje</label>
+    <textarea
+      id="mensaje"
+      maxlength="120"
+      placeholder="Escribe aquí…"
+    ></textarea>
+
+    <div class="progreso" aria-hidden="true"><div id="avance"></div></div>
+    <div class="barra">
+      <span id="contador" class="contador">0 / 120 caracteres</span>
+      <span id="restantes">120 restantes</span>
+    </div>
+
+    <div id="advertencia" class="advertencia" role="alert" aria-live="polite">
+      Has alcanzado el límite máximo de 120 caracteres.
+    </div>
+  </main>
+
+  <script src="contador.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
